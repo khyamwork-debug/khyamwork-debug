@@ -55,10 +55,9 @@
 
 ---
 
-### 📊 GitHub stats
+### 📊 My activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=khyamwork-debug&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=ff1e56&icon_color=7b2ff7&text_color=ffffff" alt="GitHub stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=khyamwork-debug&hide_border=true&background=0d1117&ring=ff1e56&fire=ff1e56&currStreakLabel=ff1e56&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
 </p>
 
