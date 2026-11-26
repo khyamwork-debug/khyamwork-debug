@@ -1,16 +1,77 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**khyamwork-debug/khyamwork-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1e56,100:7b2ff7&height=190&section=header&text=Khyam%20Akbar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=I%20build%20apps%20that%20make%20everyday%20life%20easier&descAlignY=58&descSize=18" width="100%" alt="Khyam Akbar" />
 
-Here are some ideas to get you started:
+<a href="https://github.com/khyamwork-debug">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=FF1E56&center=true&vCenter=true&width=560&lines=Windows+desktop+apps+%F0%9F%96%A5%EF%B8%8F;Music+streaming+web+app+%F0%9F%8E%B5;WhatsApp+bots+with+AI+%F0%9F%A4%96;Always+building+something+new+%E2%9C%A8" alt="Typing intro" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=khyamwork-debug&label=Profile%20views&color=7b2ff7&style=flat-square" alt="Profile views" />
+
+</div>
+
+---
+
+### 👋 About me
+
+- 🛠️ I make **practical software**: desktop tools for Windows, web apps and chat bots
+- 🎵 Currently working on **Khyam Music**, my own music streaming app
+- 🌱 Learning more about **React, Electron and AI** every day
+- ⚡ Fun fact: I build the tools I want to use myself
+
+---
+
+### 🚀 My projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🎵 Khyam Music</h4>
+      <p>A Spotify-style music app with a red and black design. Search any song, play, shuffle, repeat, like songs and make playlists.</p>
+      <p><code>React</code> <code>Vite</code> <code>Supabase</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔄 Nova Converter</h4>
+      <p>A Windows app that converts photos, videos and audio in one click: HEIC to JPG, video compression, GPU speed-up and in-app updates.</p>
+      <p><code>Electron</code> <code>FFmpeg</code> <code>Sharp</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤖 KhyamBot</h4>
+      <p>A WhatsApp bot with AI replies, contact memory, status handling and a <code>/sticker</code> command that turns photos into stickers.</p>
+      <p><code>Node.js</code> <code>Baileys</code> <code>AI</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🧰 Tools I use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,vite,nodejs,electron,html,css,supabase,git,github,vscode,windows&perline=12" alt="Tech stack" />
+</p>
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=khyamwork-debug&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=ff1e56&icon_color=7b2ff7&text_color=ffffff" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=khyamwork-debug&hide_border=true&background=0d1117&ring=ff1e56&fire=ff1e56&currStreakLabel=ff1e56&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khyamwork-debug&bg_color=0d1117&color=ffffff&line=ff1e56&point=7b2ff7&area=true&area_color=ff1e56&hide_border=true" width="100%" alt="Contribution graph" />
+</p>
+
+---
+
+<div align="center">
+
+**Thanks for visiting! ⭐ If you like something here, say hi.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:ff1e56&height=110&section=footer" width="100%" alt="" />
+
+</div>
