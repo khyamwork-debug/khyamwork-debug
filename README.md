@@ -33,14 +33,21 @@
       <p><code>React</code> <code>Vite</code> <code>Supabase</code></p>
     </td>
     <td width="33%" valign="top">
-      <h4>🔄 Nova Converter</h4>
-      <p>A Windows app that converts photos, videos and audio in one click: HEIC to JPG, video compression, GPU speed-up and in-app updates.</p>
-      <p><code>Electron</code> <code>FFmpeg</code> <code>Sharp</code></p>
+      <h4>🌙 Nova Unsend</h4>
+      <p>A Windows app to bulk-unsend your own Instagram messages, export chats, save stories and see who doesn't follow you back.</p>
+      <p><code>Python</code> <code>PySide6</code> <code>Instagram API</code></p>
     </td>
     <td width="33%" valign="top">
       <h4>🤖 KhyamBot</h4>
       <p>A WhatsApp bot with AI replies, contact memory, status handling and a <code>/sticker</code> command that turns photos into stickers.</p>
       <p><code>Node.js</code> <code>Baileys</code> <code>AI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🧾 Shop POS</h4>
+      <p>Offline billing and stock software for small shops: receipts, discounts, stock by size and colour, cash book, profit reports and Google Drive backup.</p>
+      <p><code>Electron</code> <code>JavaScript</code> <code>Windows</code></p>
     </td>
   </tr>
 </table>
@@ -50,7 +57,7 @@
 ### 🧰 Tools I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,vite,nodejs,electron,html,css,supabase,git,github,vscode,windows&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,py,react,vite,nodejs,electron,qt,html,css,supabase,git,github,vscode,windows&perline=14" alt="Tech stack" />
 </p>
 
 ---
